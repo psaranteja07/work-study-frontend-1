@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const API_BASE_URL = 'http://localhost:9142/api';
+const API_BASE_URL = 'https://work-study-backend-2-1.onrender.com/api';
 
 const api = axios.create({
   baseURL: API_BASE_URL,
