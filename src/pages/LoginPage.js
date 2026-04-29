@@ -214,20 +214,7 @@ const LoginPage = () => {
             </p>
           </div>
 
-          {/* Demo Credentials */}
-          <div className="mt-6 p-5 rounded-2xl bg-white/[0.02] border border-white/[0.04]">
-            <div className="flex items-center gap-2 mb-3">
-              <div className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></div>
-              <p className="text-xs text-white/40 font-semibold uppercase tracking-wider">Demo Credentials</p>
-            </div>
-            <div className="flex items-center justify-between">
-              <div>
-                <p className="text-sm text-white/60 font-mono">admin@workstudy.com</p>
-                <p className="text-xs text-white/30 font-mono mt-1">admin123</p>
-              </div>
-              <span className="badge badge-approved text-[10px]">ADMIN</span>
-            </div>
-          </div>
+
         </div>
       </div>
     </div>
