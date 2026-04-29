@@ -50,7 +50,7 @@ export const jobsAPI = {
 export const applicationsAPI = {
   getAll: () => api.get('/applications'),
   apply: (jobId) => api.post('/applications', { jobId }),
-  updateStatus: (id, status) => api.put(`/applications/${id}`, { status }),
+  updateStatus: (id, status) => api.put(`/applications/${id}/status`, { status }),
   delete: (id) => api.delete(`/applications/${id}`),
 };
 
